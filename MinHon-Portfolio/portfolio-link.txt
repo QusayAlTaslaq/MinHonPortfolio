@@ -1,0 +1,4 @@
+After uploading this folder to GitHub, use the repository link in the internship form.
+
+Example:
+https://github.com/YourUsername/MinHon-Portfolio
